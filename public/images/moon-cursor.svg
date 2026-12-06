@@ -1,0 +1,11 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7b6cf"/>
+      <stop offset="100%" stop-color="#c85c83"/>
+    </linearGradient>
+  </defs>
+  <path d="M25 5 C12 7 7 22 17 30 C21 33 27 31 31 27 C22 29 15 23 16 15 C17 10 20 7 25 5Z"
+        fill="url(#moon)" stroke="#a84670" stroke-width="1.3"/>
+</svg>
