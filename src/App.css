@@ -114,15 +114,17 @@ a {
         color: #b4778d;
         font-style: italic;
     }
-
 .hero-description {
-    max-width: 410px;
-    margin-top: 30px;
-    color: #806b72;
-    font-size: 14px;
-    line-height: 2;
+    max-width: 850px;
+    margin: 22px auto 0;
+    color: #fff0f5;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    letter-spacing: 0.5px;
 }
-
 .hero-actions {
     display: flex;
     align-items: center;
@@ -2890,3 +2892,15 @@ body.admin-page * {
     .journal-grid .journal-card:nth-child(6) {
         animation-delay: .9s;
     }
+/* Hero romantic message */
+.hero .hero-description {
+    max-width: 1000px !important;
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 36px !important;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.8px;
+    color: #fff0f5;
+    text-align: center;
+    margin: 25px auto 0;
+}

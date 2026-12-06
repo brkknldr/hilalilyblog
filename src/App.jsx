@@ -15,9 +15,7 @@ function Home() {
                     <span className="eyebrow reveal">WELCOME TO HILALILY</span>
                     <h1 className="reveal">A little world of Hilal.</h1>
                     <p className="reveal">
-                        A personal space filled with little moments,
-                        beautiful memories, lifestyle stories and everything
-                        that makes life special.
+                        This story is a gift to me from the man I love.
                     </p>
                     <div className="hero-actions reveal">
                         <Link to="/discover" className="hero-button">
