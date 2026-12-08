@@ -17,6 +17,13 @@ function Home() {
                     <p className="reveal">
                         This story is a gift to me from the man I love.
                     </p>
+
+                    <div className="hero-seo-description">
+                            Welcome to Hilalily Blog, Hilal's personal little world.
+                            Discover lifestyle stories, daily moments, personal memories,
+                            photography and vlogs, all gathered in one place.
+                    </div>
+                    
                     <div className="hero-actions reveal">
                         <Link to="/discover" className="hero-button">
                             DISCOVER MY WORLD
@@ -217,6 +224,10 @@ function StoryDetail() {
     const [story, setStory] = useState(null)
     const [loading, setLoading] = useState(true)
 
+    const readingTime = Math.max(
+        1,
+        Math.ceil((story?.content || '').trim().split(/\s+/).filter(Boolean).length / 200)
+    )
     const fallbackStories = {
         'new-chapter': {
             title: 'A new chapter begins',
@@ -287,7 +298,11 @@ function StoryDetail() {
 
                 <h1>{story.title}</h1>
                 <p className="story-date">A LITTLE MEMORY</p>
+                <p className="story-reading-time">
+                    {readingTime} MIN READ
+                </p>
 
+                
                 {story.image_url && (
                     <img
                         src={story.image_url}
