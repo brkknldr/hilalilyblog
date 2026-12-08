@@ -288,9 +288,11 @@ function StoryDetail() {
     return (
         <main className="story-detail-page">
             <section className="story-detail">
-                <Link to="/stories" className="story-back">
-                    ← BACK TO STORIES
-                </Link>
+                <div className="story-back-wrapper">
+                    <Link to="/stories" className="story-back">
+                        ← BACK TO STORIES
+                    </Link>
+                </div>
 
                 <span className="eyebrow">
                     {story.category || 'LIFESTYLE'}

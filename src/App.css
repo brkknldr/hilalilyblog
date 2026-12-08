@@ -329,7 +329,7 @@ a {
 
 .journal-section {
     text-align: center;
-    padding: 120px 20px;
+    padding: 35px 20px 20px;
 }
 
     .journal-section > p:not(.eyebrow) {
@@ -592,8 +592,8 @@ footer > a:not(.footer-logo) {
 .journal-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
-    margin-top: 55px;
+    gap: 20px;
+    margin-top: 20px;
 }
 
 .journal-card {
@@ -608,11 +608,11 @@ footer > a:not(.footer-logo) {
     }
 
 .journal-image {
-    height: 220px;
+    height: 150px;
     display: flex;
     align-items: flex-start;
     justify-content: flex-end;
-    padding: 18px;
+    padding: 12px;
 }
 
     .journal-image span {
@@ -2941,25 +2941,28 @@ body.admin-page * {
     letter-spacing: 2px;
     text-transform: uppercase;
 }
-.story-detail {
-    max-width: 900px;
-    margin: 60px auto;
-    padding: 0 30px;
-}
-
 .story-back {
-    display: inline-block;
-    margin-bottom: 35px;
-    color: #a94f73;
-    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    margin: 0 0 35px 0;
+    background: #B84D78;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
     letter-spacing: 1.5px;
     text-decoration: none;
-    transition: 0.3s;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(184, 77, 120, 0.2);
+    transition: all 0.3s ease;
 }
 
     .story-back:hover {
-        color: #71334f;
-        transform: translateX(-4px);
+        background: #963B61;
+        color: #ffffff;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(150, 59, 97, 0.3);
     }
 
 .story-detail .eyebrow {
@@ -2969,10 +2972,12 @@ body.admin-page * {
 
 .story-detail h1 {
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: 42px;
-    line-height: 1.25;
-    color: #66384e;
-    margin-bottom: 15px;
+    font-size: 46px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+    color: #63364d;
+    margin: 12px 0 18px;
 }
 
 .story-date,
@@ -3013,4 +3018,124 @@ body.admin-page * {
         max-width: 100%;
         max-height: 350px;
     }
+}
+.story-back-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    margin-bottom: 35px;
+}
+.story-back-wrapper {
+    justify-content: flex-start;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.story-detail .eyebrow,
+.story-detail h1,
+.story-detail .story-date,
+.story-detail .story-reading-time {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+.story-detail .eyebrow {
+    margin-bottom: 10px;
+}
+
+.story-detail h1 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.story-detail-image {
+    margin-top: 25px;
+}
+.story-detail-text {
+    max-width: 600px;
+    margin: 25px calc(50% - 330px) 30px auto;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #705c64;
+}
+.story-detail .eyebrow {
+    font-family: 'Dancing Script', cursive;
+    font-size: 19px;
+}
+
+.story-detail .story-date,
+.story-detail .story-reading-time {
+    font-family: 'Lato', sans-serif;
+    font-size: 13px;
+    width: 600px;
+    max-width: 100%;
+    margin: 5px auto;
+    text-align: left;
+}
+
+.story-detail-text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 19px;
+    line-height: 1.5;
+    margin-top: 18px;
+    color: #963B61;
+}
+.story-detail .eyebrow,
+.story-detail h1,
+.story-detail .story-date,
+.story-detail .story-reading-time,
+.story-detail-image,
+.story-detail-text {
+    
+}
+.story-detail {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.story-detail-image {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    max-height: 300px;
+}
+
+.story-detail-text {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+.story-detail .eyebrow,
+.story-detail h1,
+.story-detail .story-date,
+.story-detail .story-reading-time {
+    width: 600px;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    transform: none;
+    text-align: left;
+}
+
+.story-detail-image {
+    transform: none;
+}
+.story-detail .eyebrow,
+.story-detail h1,
+.story-detail .story-date,
+.story-detail .story-reading-time {
+    width: 600px;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    transform: none;
+}
+
+.story-detail-image {
+    margin-left: auto;
+    margin-right: auto;
+    transform: none;
 }
